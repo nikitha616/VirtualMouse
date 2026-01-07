@@ -1,3 +1,8 @@
+"""
+Utility functions for hand gesture recognition and mouse control.
+Handles landmark processing, gesture detection, and action mapping.
+"""
+
 import numpy as np
 
 def get_angle(a, b, c):
