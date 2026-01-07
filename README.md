@@ -26,14 +26,6 @@ This project implements a gesture-based virtual mouse system that enables real-t
 3. Interprets hand gestures based on landmark positions
 4. Maps recognized gestures to mouse actions using PyAutoGUI
 
-## Project Structure
-
-live_mouse_control_using_hand_gestures/
-├── main.py # Main application logic and video processing
-├── util.py # Gesture recognition and helper functions
-├── README.md # Project documentation
-└── .gitignore
-
 ## Installation
 
 Ensure Python 3.8 or higher is installed, then install the required dependencies:
